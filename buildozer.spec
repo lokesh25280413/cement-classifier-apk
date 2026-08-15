@@ -13,14 +13,14 @@ package.domain = org.cement.analysis
 source.dir = .
 
 # (list) Source files to include (let empty to include all the files)
-source.include_exts = py,png,jpg,tflite,keras,kv,atlas
+source.include_exts =  py,png,jpg,jpeg,kv,tflite
 
 # (str) Application versioning
 version = 1.0.0
 
 # (list) Application requirements
 # comma separated e.g. requirements = sqlite3,kivy
-requirements = python3,kivy,numpy,opencv,tensorflow-lite,pillow,plyer
+requirements = python3,kivy,numpy,pillow,opencv,plyer
 
 # (str) Custom source folders for requirements
 # (list) Permissions
